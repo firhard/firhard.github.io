@@ -3,29 +3,29 @@
 #
 
 sidebar:
-  position: right # position of the sidebar : left or right
+  position: left # position of the sidebar : left or right
   about: True # set to False or comment line if you want to remove the "how to use?" in the sidebar
   education: True # set to False if you want education in main section instead of in sidebar
 
   # Profile information
-  name: Alan Doe
-  tagline: Full Stack Developer
+  name: Firhard Roslan
+  tagline: Cyber Security Researcher
   avatar: profile.png #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
 
   # Sidebar links
-  email: example@email.com
-  phone: 012 345 6789
-  timezone: America/Cancun # Enter your timezone, e.g., America/Havana, Africa/Casablanca, America/North_Dakota/Center
-  citizenship:
-  website: https://example.com/ # Include the full website URL, including "http://" or "https://".
-  linkedin: alandoe
-  xing: alandoe
-  github: jekyll
+  email: firhard@gmail.com
+  # phone: 012 345 6789
+  timezone: BST/GMT # Enter your timezone, e.g., America/Havana, Africa/Casablanca, America/North_Dakota/Center
+  citizenship: Malaysia
+  website: https://firhard.github.io/ # Include the full website URL, including "http://" or "https://".
+  linkedin: firhardroslan
+  # xing: alandoe
+  github: firhard
   telegram: # add your nickname without '@' sign
   gitlab:
   bitbucket:
-  bluesky: '@jekyllrb.bsky.social' # Specify your full Bluesky handle
-  twitter: '@jekyllrb'
+  # bluesky: '@jekyllrb.bsky.social' # Specify your full Bluesky handle
+  twitter: '@firhard'
   stack-overflow: # Number/Username, e.g. 123456/alandoe
   codewars:
   goodreads: # Number-Username, e.g. 123456-alandoe
@@ -38,249 +38,167 @@ sidebar:
     title: Languages
     info:
     - idiom: English
+      level: Professional
+
+    - idiom: Malay
       level: Native
-
-    - idiom: French
-      level: Professional
-
-    - idiom: Spanish
-      level: Professional
 
   interests:
     title: Interests
     info:
-    - item: Climbing
+    - item: Football
       link:
 
 
-    - item: Snowboarding
+    - item: Running
       link:
 
-
-    - item: Cooking
-      link:
 
 
 career-profile:
   title: Career Profile
   summary: |
-    Summarise your career here lorem ipsum dolor sit amet, consectetuer
-    adipiscing elit. You can [download this free resume/CV template here]().
-    Aenean commodo ligula eget dolor aenean massa. Cum sociis natoque
-    penatibus et magnis dis parturient montes, nascetur ridiculus mus.
-    Donec quam felis, ultricies nec, pellentesque eu.
-    Second paragraph if required.
+    My research focuses on improving the reliability and effectiveness of unit test suites to support the development of secure and trustworthy software systems. In my PhD work, I introduced a comprehensive framework for assessing test suite health, going beyond traditional metrics like code coverage to include factors such as fault detection capability, brittleness, flakiness, and realism—qualities that are essential for identifying vulnerabilities and ensuring software resilience. By developing automated techniques to assess and repair test suites, I aim to strengthen testing infrastructures that help detect regressions and security flaws more effectively. My work bridges automated software testing, empirical software engineering, and cybersecurity-focused software assurance.
 education:
   title: Education
   info:
-  - degree: MSc in Computer Science
-    university: University of London
-    time: 2011 - 2012
-    details: |
-      Describe your study here lorem ipsum dolor sit amet, consectetuer
-      adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum
-      sociis natoque penatibus et magnis dis parturient montes, nascetur
-      ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu,
-      pretium quis, sem.
-        - Bullet point
-        - Bullet point
-  - degree: BSc in Applied Mathematics
-    university: Bristol University
-    time: 2007 - 2011
-    details: |
-      Describe your study here lorem ipsum dolor sit amet, consectetuer
-      adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum
-      sociis natoque penatibus et magnis dis parturient montes, nascetur
-      ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu,
-      pretium quis, sem.
-        - Bullet point
-        - Bullet point
+  - degree: Ph.D. in Computer Science
+    university: University of Sheffield
+    time: 2021 - 2025
+  - degree: MSc in Advanced Software Engineering
+    university: University of Sheffield
+    time: 2017 - 2018
+  - degree: BSc in Computer Engineering
+    university: University of Nebraska-Lincoln
+    time: 2014 - 2017
 
 experiences:
   title: Experiences
   info:
-  - role: Lead Developer
-    time: 2015 - Present
-    company: Startup Hubs, San Francisco
+  - role: Software Engineer
+    time: April 2019 - December 2020
+    company: Oracle Corporation, Malaysia
     details: |
-      Describe your role here lorem ipsum dolor sit amet, consectetuer
-      adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.
-      Cum sociis natoque penatibus et magnis dis parturient montes,
-      nascetur ridiculus mus. Donec quam felis, ultricies nec,
-      pellentesque eu, pretium quis, sem. Nulla consequat massa quis
-      enim. Donec pede justo. Sed ut perspiciatis unde omnis iste natus
-      error sit voluptatem accusantium doloremque laudantium, totam rem
-      aperiam, eaque ipsa quae ab illo inventore veritatis et quasi
-      architecto beatae vitae dicta sunt explicabo.
-        - Bullet point
-        - Bullet point
-  - role: Senior Software Engineer
-    time: 2014 - 2015
-    company: Google, London
+     I worked as a full-stack software developer on Oracle’s next-generation Cruise system, using Oracle JET (Knockout.js/React), Spring REST APIs, and OracleDB, with CI/CD pipelines via Jenkins to streamline deployment and testing. I also maintained the legacy Cruise system built in C#-ASP.Net and VB.Net, resolving critical payment system issues and improving database performance. In an agile, test-driven development environment, I consistently applied a test-first approach, achieving around 85% branch coverage in regression test suites and ensuring thorough validation of all production fixes. Additionally, I contributed to R&D efforts to modernize and standardize the Oracle Hospitality front-end framework, collaborating with the design team to unify UI components across mobile and web platforms.
+  - role: Research Software Engineer
+    time: September 2018 - January 2019
+    company: University of Sheffield, UK
     details: |
-      Describe your role here lorem ipsum dolor sit amet, consectetuer
-      adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.
-      Cum sociis natoque penatibus et magnis dis parturient montes,
-      nascetur ridiculus mus. Donec quam felis, ultricies nec,
-      pellentesque eu, pretium quis, sem.
-        - Bullet point
-        - Bullet point
-  - role: UI Developer
-    time: 2012 - 2014
-    company: Amazon, London
+      I worked with the OAK research group at the University of Sheffield collaborating NHS doctors to develop an online Visual Acuity Test application, working as a full-stack web and Android developer. My contributions focused on implementing real-time video communication using SocketIO and WebRTC, deploying the NodeJS server, and managing data storage with MongoDB. I also maintained regression test suites using the Espresso framework for the Android (Java) app and Jest for the NodeJS backend to ensure reliability across the system.
+  - role: Internship
+    time: May 2016 - August 2016
+    company: Cybersecurity Malaysia, Malaysia
     details: |
-      Describe your role here lorem ipsum dolor sit amet, consectetuer
-      adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.
-      Cum sociis natoque penatibus et magnis dis parturient montes,
-      nascetur ridiculus mus. Donec quam felis, ultricies nec,
-      pellentesque eu, pretium quis, sem.
-        - Bullet point
-        - Bullet point
+      I conducted security vulnerability analyses (penetration testing) for one of the Malaysian Government's back-end systems.
 
-certifications:
-  title: Certifications
-  list:
-  - name: CV Builder
-    start: 2020
-    end: 2021
-    organization: Microsoft
-    credentialid: 111-222
-    credentialurl: www.google.com
-    credentialname: Google
-    details: |
-      Details about cert. Lorem ipsum dolor sit amet, consectetur
-      adipiscing elit.
-      Nullam eget orci purus. Nullam ultrices neque nibh.
-      Aenean fermentum, felis vulputate suscipit accumsan,
-      sem enim bibendum augue, sed convallis arcu lacus at dui.
-      Pellentesque et nibh suscipit, vestibulum turpis eu, semper tortor.
-      Praesent felis nibh, eleifend id eleifend id, dictum id enim.
-      Praesent venenatis erat non augue suscipit consectetur.
-
-      Second paragraph. Sed eleifend enim ante, vitae efficitur purus
-      fringilla vel. Ut euismod, sem sed vulputate venenatis,
-      justo diam viverra velit, sed rhoncus leo leo eu justo.
-      Suspendisse placerat risus ante, sed porta nisi blandit at.
-  - name: Git learning
-    start: 2019
-    end:
-    organization: Microsoft
-    credentialid: 111-222
-    credentialurl: www.github.com
-    credentialname: Github
-    details: |
-      Older certification. Lorem ipsum dolor sit amet, consectetur
-      adipiscing elit.
-      Nullam eget orci purus. Nullam ultrices neque nibh.
-      Aenean fermentum, felis vulputate suscipit accumsan,
-      sem enim bibendum augue, sed convallis arcu lacus at dui.
-      Pellentesque et nibh suscipit, vestibulum turpis eu, semper tortor.
-      Praesent felis nibh, eleifend id eleifend id, dictum id enim.
-      Praesent venenatis erat non augue suscipit consectetur.
-
-projects:
-  title: Projects
-  intro: >
-    You can list your side projects in this section. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum et ligula in nunc bibendum fringilla a eu lectus.
-  assignments:
-  - title: Velocity
-    link: "#hook"
-    tagline: "A responsive website template designed to help startups promote, market and sell their products."
-
-  - title: DevStudio
-    link: "#"
-    tagline: "A responsive website template designed to help web developers/designers market their services."
-
-  - title: Tempo
-    link: "#"
-    tagline: "A responsive website template designed to help startups promote their products or services and to attract users &amp; investors"
-
-  - title: Atom
-    link: "#"
-    tagline: "A comprehensive website template solution for startups/developers to market their mobile apps."
-
-  - title: Delta
-    link: "#"
-    tagline: "A responsive Bootstrap one page theme designed to help app developers promote their mobile apps"
-
-oss:
-  title: OSS Contributions
-  intro: >
-    You can list your open source software contributions in this section. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum et ligula in nunc bibendum fringilla a eu lectus.
-  contributions:
-  - title: Tempo
-    link: "#"
-    tagline: "A responsive website template designed to help startups promote their products or services and to attract users &amp; investors"
-
-  - title: Atom
-    link: "#"
-    tagline: "A comprehensive website template solution for startups/developers to market their mobile apps."
-
-  - title: Delta
-    link: "#"
-    tagline: "A responsive Bootstrap one page theme designed to help app developers promote their mobile apps"
 
 publications:
   title: Publications
-  intro: |
-    You can list your publications in this section. Lorem ipsum dolor sit
-    amet, consectetur adipiscing elit. Vestibulum et ligula in nunc
-    bibendum fringilla a eu lectus.
   papers:
-  - title: The Art of Computer Programming
-    link: "#"
-    authors: Donald E. Knuth
-    conference: Addison-Wesley, 1968
+  - title: "Test Suite Health: Automatically Improving the Reliability and Effectiveness of Test Suites"
+    link: "https://etheses.whiterose.ac.uk/id/eprint/36618/1/Roslan_Firhard_MinorCorrections.pdf"
+    authors: Muhammad Firhard Roslan.
+    conference: "Ph.D. thesis, University of Sheffield, UK, 2025."
 
-  - title: "Genetic Programming III: Darwinian Invention &amp; Problem Solving"
-    link: "#"
-    authors: Koza, J.R., Andre, D., Bennett, F.H., Keane, M.A.
-    conference: "Morgan Kaufmann Publishers Inc., San Francisco, CA, USA, 1st edn. (1999)"
+  - title: "Beyond Test Flakiness: A Manifesto for a Holistic Approach to Test Suite Health"
+    link: "https://philmcminn.com/publications/mcminn2025.pdf"
+    authors: McMinn, P., Roslan, M.F., and Kapfhammer, G.M.
+    conference: "2025 IEEE/ACM International Flaky Tests Workshop (FTW) Proceedings"
 
-  - title: A syntax directed compiler for Algol 60
-    link: "#"
-    authors: Edgar T. Irons
-    conference: "Comm. ACM 4 (1961), 51–55"
+  - title: "Viscount: A direct method call coverage tool for Java"
+    link: "https://eprints.whiterose.ac.uk/id/eprint/216883/1/paper.pdf"
+    authors: Roslan, M.F., Rojas, J.M., and McMinn, P.
+    conference: "2024 IEEE International Conference on Software Maintenance and Evolution (ICSME) — Tool Demo Track"
 
-recommendations:
-  title: Recommendations
-  list:
-  - person: Yareli Perez
-    email: perezyareli@example.com
-    phone: 012 345 6789
-    role: General Director at example.com
-    recommendation: |
-      Alan Doe is a super employee!
-  - person: Lara Henderson
-    email: larah@example.com
-    phone: 012 345 6789
-    role: General Director at example.com
-    recommendation: |
-      I would like to work with Alan Doe again!
+  - title: "Private—Keep Out? Understanding How Developers Account for Code Visibility in Unit Testing"
+    link: "https://eprints.whiterose.ac.uk/id/eprint/216884/1/paper.pdf"
+    authors: Roslan, M.F., Rojas, J.M., and McMinn, P.
+    conference: "2024 IEEE International Conference on Software Maintenance and Evolution (ICSME) — Research Track"
 
-      He is a great employee!
+  - title: "Do Automatic Test Generation Tools Generate Flaky Tests?"
+    link: "https://dl.acm.org/doi/abs/10.1145/3597503.3608138"
+    authors: Gruber, M., Roslan, M.F., Parry, O., Scharnböck, F., McMinn, P., and Fraser G.
+    conference: "2024 IEEE International Conference on Software Engineering (ICSE) — Research Track"
 
-skills:
-  title: Skills &amp; Proficiency
+  - title: "An empirical comparison of EvoSuite and DSpot for improving developer-written test suites with respect to mutation score"
+    link: "https://link.springer.com/chapter/10.1007/978-3-031-21251-2_2"
+    authors: Roslan, M.F., Rojas, J.M., and McMinn, P.
+    conference: "International Symposium on Search Based Software Engineering (SSBSE) 2022"
 
-  toolset:
-  - name: Python & Django
-    level: 98%
+projects:
+  title: Projects
+  assignments:
+  - title: Viscount
+    link: "https://github.com/unittesting-nonpublic/viscount"
+    tagline: "A library that identify production methods and its visibility that are being called directly in JUnit tests."
 
-  - name: Javascript & jQuery
-    level: 98%
+  - title: EvoSuite AMP
+    link: "https://github.com/test-amplification/EvoSuiteAmp-framework"
+    tagline: "An automated approach that improves assertion quality in unit tests by adding assertions that can improve mutation score. This work is based on the EvoSuite framework."
 
-  - name: Angular
-    level: 98%
+  - title: EvoSuite UTOPIA
+    link: "https://anonymous.4open.science/r/evosuite-utopia/README.md"
+    tagline: "An automated technique that refactors unit tests by replacing direct calls to non-public methods with equivalent sequences using only public APIs, improving test maintainability and realism while preserving coverage. This work is based on the EvoSuite framework."
 
-  - name: HTML5 & CSS
-    level: 95%
+# oss:
+#   title: OSS Contributions
+#   intro: >
+#     You can list your open source software contributions in this section. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum et ligula in nunc bibendum fringilla a eu lectus.
+#   contributions:
+#   - title: Tempo
+#     link: "#"
+#     tagline: "A responsive website template designed to help startups promote their products or services and to attract users &amp; investors"
 
-  - name: Ruby on Rails
-    level: 85%
+#   - title: Atom
+#     link: "#"
+#     tagline: "A comprehensive website template solution for startups/developers to market their mobile apps."
 
-  - name: Sketch & Photoshop
-    level: 60%
+#   - title: Delta
+#     link: "#"
+#     tagline: "A responsive Bootstrap one page theme designed to help app developers promote their mobile apps"
 
-footer: >
-  Designed with <i class="fas fa-heart"></i> by <a href="http://themes.3rdwavemedia.com" target="_blank" rel="nofollow">Xiaoying Riley</a>
+
+  
+
+# recommendations:
+#   title: Recommendations
+#   list:
+#   - person: Yareli Perez
+#     email: perezyareli@example.com
+#     phone: 012 345 6789
+#     role: General Director at example.com
+#     recommendation: |
+#       Alan Doe is a super employee!
+#   - person: Lara Henderson
+#     email: larah@example.com
+#     phone: 012 345 6789
+#     role: General Director at example.com
+#     recommendation: |
+#       I would like to work with Alan Doe again!
+
+#       He is a great employee!
+
+# skills:
+#   title: Skills &amp; Proficiency
+
+#   toolset:
+#   - name: Python & Django
+#     level: 98%
+
+#   - name: Javascript & jQuery
+#     level: 98%
+
+#   - name: Angular
+#     level: 98%
+
+#   - name: HTML5 & CSS
+#     level: 95%
+
+#   - name: Ruby on Rails
+#     level: 85%
+
+#   - name: Sketch & Photoshop
+#     level: 60%
+
+# footer: >
+#   Designed with <i class="fas fa-heart"></i> by <a href="http://themes.3rdwavemedia.com" target="_blank" rel="nofollow">Xiaoying Riley</a>
