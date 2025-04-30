@@ -15,6 +15,13 @@
     <h3 class="tagline">{{ sidebar.tagline }}</h3>
     {% endif %}
 
+    {% if sidebar.research_interests %}
+    <br>
+     Research Interests: <br>
+      {{ sidebar.research_interests }}
+      <br>
+    {% endif %}
+
   </div><!--//profile-container-->
 
   {% include contact.html %}
