@@ -9,7 +9,7 @@ sidebar:
 
   # Profile information
   name: Firhard Roslan
-  tagline: Postdoctoral Researcher at University of Bristol
+  tagline: Post-doctoral Researcher at University of Bristol
   avatar: profile.png #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
   research_interests: "Program Analysis, Software Testing & Security, Empirical Software Engineering"
 
@@ -59,7 +59,7 @@ sidebar:
 career-profile:
   title: Career Profile
   summary: |
-   I am a Research Associate at the University of Bristol. My PhD research focuses on improving the reliability and effectiveness of unit test suites to support the development of secure and trustworthy software systems. In my PhD work, I introduced a comprehensive framework for assessing test suite health, going beyond traditional metrics like code coverage to include factors such as fault detection capability, brittleness, flakiness, and realism—qualities that are essential for identifying vulnerabilities and ensuring software resilience. By developing automated techniques to assess and repair test suites, I aim to strengthen testing infrastructures that help detect regressions and security flaws more effectively. My work bridges automated software testing, empirical software engineering, and cybersecurity-focused software assurance.
+   I am a Post-doctoral Research Associate at the University of Bristol. My PhD research focuses on improving the reliability and effectiveness of unit test suites to support the development of secure and trustworthy software systems. In my PhD work, I introduced a comprehensive framework for assessing test suite health, going beyond traditional metrics like code coverage to include factors such as fault detection capability, brittleness, flakiness, and realism—qualities that are essential for identifying vulnerabilities and ensuring software resilience. By developing automated techniques to assess and repair test suites, I aim to strengthen testing infrastructures that help detect regressions and security flaws more effectively. My work bridges automated software testing, empirical software engineering, and cybersecurity-focused software assurance.
 education:
   title: Education
   info:
