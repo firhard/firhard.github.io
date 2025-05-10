@@ -27,7 +27,7 @@ sidebar:
   bitbucket:
   # bluesky: '@jekyllrb.bsky.social' # Specify your full Bluesky handle
   twitter: '@firhard'
-  timezone: BST/GMT # Enter your timezone, e.g., America/Havana, Africa/Casablanca, America/North_Dakota/Center
+  timezone: Europe/London # Enter your timezone, e.g., America/Havana, Africa/Casablanca, America/North_Dakota/Center
   citizenship: Malaysia
   stack-overflow: # Number/Username, e.g. 123456/alandoe
   codewars:
