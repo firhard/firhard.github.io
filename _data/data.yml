@@ -103,7 +103,7 @@ publications:
   papers:
   - title: "Test Suite Health: Automatically Improving the Reliability and Effectiveness of Test Suites"
     link: "https://etheses.whiterose.ac.uk/id/eprint/36618/1/Roslan_Firhard_MinorCorrections.pdf"
-    authors: Muhammad Firhard Roslan.
+    authors: Muhammad Firhard Roslan. Supervised by Prof. Phil McMinn. 
     conference: "Ph.D. thesis, University of Sheffield, UK, 2025."
 
   - title: "Beyond Test Flakiness: A Manifesto for a Holistic Approach to Test Suite Health"
