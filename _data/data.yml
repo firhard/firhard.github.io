@@ -140,7 +140,7 @@ projects:
 
   - title: EvoSuite AMP
     link: "https://github.com/test-amplification/EvoSuiteAmp-framework"
-    tagline: "An automated approach that improves assertion quality in unit tests by adding assertions that can improve mutation score. This work is based on the EvoSuite framework."
+    tagline: "An automated method to enhance unit test assertions and mutation scores, built on the EvoSuite framework."
 
   - title: EvoSuite UTOPIA
     link: "https://anonymous.4open.science/r/evosuite-utopia/README.md"
