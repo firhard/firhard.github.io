@@ -2,10 +2,10 @@
 
 # Site Settings
 title: Firhard Roslan
-url: 'http://firhard.github.io'
+url: 'https://firhard.github.io'
 
 #change it according to your repository name
-# disabling since we are using a custom domain
+# disable this for a project-site subdirectory
 #baseurl: '/online-cv' 
 
 description: Firhard's Resume
