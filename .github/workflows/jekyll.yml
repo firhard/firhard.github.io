@@ -45,6 +45,10 @@ jobs:
         uses: actions/configure-pages@v5
         with:
           enablement: true
+      - name: Use GitHub Actions for Pages builds
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api --method PUT "repos/${GITHUB_REPOSITORY}/pages" -f build_type=workflow
       - name: Build with Jekyll
         # Outputs to the './_site' directory by default
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
